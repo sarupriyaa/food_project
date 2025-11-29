@@ -1,0 +1,37 @@
+import React from "react";
+
+const About = () => {
+  return (
+    <div className="about-container">
+      <div className="about-header">
+        <img
+          src="https://images.unsplash.com/photo-1504674900247-0877df9cc836"
+          alt="About Food Recipe"
+          className="about-bg-image"
+        />
+        <h1 className="about-title">About Us</h1>
+      </div>
+      <div className="about-content">
+        <p>
+          Welcome to <strong>RecipeBook</strong> — your ultimate companion
+          for discovering, creating, and sharing delicious recipes from all
+          around the world. Whether you are a beginner learning the basics or a
+          professional chef exploring new tastes, our platform is designed to
+          inspire every food lover.
+        </p>
+        <p>
+          Our mission is to make cooking simple, enjoyable, and accessible to
+          everyone. We provide step-by-step recipes, ingredient lists, cooking
+          tips, and user-friendly features so that anyone can prepare great meals
+          at home.
+        </p>
+        <p>
+          Join our community today and start exploring thousands of recipes,
+          share your own dishes, and make cooking a delightful experience.
+        </p>
+      </div>
+    </div>
+  );
+};
+
+export default About;
