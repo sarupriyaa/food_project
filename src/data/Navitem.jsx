@@ -14,6 +14,8 @@ const Navitem = [
       { id: 37, title: "Desserts", to: "/desserts"}
     ] 
   },
-  { id:4, title: "Create", to: "/create"},
+  // { id:4, title: "Create", to: "/create"},
+  // {id:5, title:"Admin" , to:"/admin"},
+  // {id:6, title:"Register", to:"/register"}
 ];
 export default Navitem;

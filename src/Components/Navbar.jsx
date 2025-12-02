@@ -77,12 +77,11 @@ function Navbar() {
             <Link to="/login" className="btn sign-in-btn" onClick={() => setIsOpen(false)}>
               Sign In
             </Link>
-            {/* <Link to="/register" className="btn sign-up-btn" onClick={() => setIsOpen(false)}>
+            <Link to="/register" className="btn sign-up-btn" onClick={() => setIsOpen(false)}>
               Sign Up
-            </Link> */}
+            </Link> 
           </div>
           <div>
-            {/* <Search/> */}
           </div>
         </ul>
       </div>

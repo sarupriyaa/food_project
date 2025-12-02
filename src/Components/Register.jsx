@@ -1,10 +1,13 @@
 import React, { useState } from "react";
 import { useFormik } from "formik";
 import * as Yup from "yup";
+import { useNavigate } from "react-router-dom";
 
 const Register = () => {
   const [imagePreview, setImagePreview] = useState(null);
-  const API = "http://localhost/project/register.php";
+  const navigate = useNavigate();
+
+  const API = "http://localhost:8080/food/backend/Register/register.php";
 
   const formik = useFormik({
     initialValues: {
@@ -51,10 +54,17 @@ const Register = () => {
         });
 
         const data = await response.json();
+
         if (data.success) {
           alert("Registration successful!");
+
           resetForm();
           setImagePreview(null);
+
+          // 🚀 REDIRECT TO LOGIN
+          setTimeout(() => {
+            navigate("/login");
+          }, 500);
         } else {
           alert(data.message || "Registration failed!");
         }
@@ -81,6 +91,7 @@ const Register = () => {
         <h2>Create an Account</h2>
 
         <form onSubmit={formik.handleSubmit}>
+          
           {/* Profile Image */}
           <div className="image-upload">
             <div className="image-preview">
